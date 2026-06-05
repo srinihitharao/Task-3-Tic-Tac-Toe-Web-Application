@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width,initial-scale=1">
+
+<link
+rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Tic Tac Toe</h1>
+
+<div class="settings">
+
+<select id="mode">
+
+<option value="player">
+Player 1 vs Player 2
+</option>
+
+<option value="computer">
+Player vs Computer
+</option>
+
+</select>
+
+<select id="symbol">
+
+<option value="X">
+Play as X
+</option>
+
+<option value="O">
+Play as O
+</option>
+
+</select>
+
+</div>
+
+<h2 id="turn">
+
+Player X Turn
+
+</h2>
+
+<div id="board"></div>
+
+<button onclick="restart()">
+
+Restart Game
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
